@@ -20,11 +20,10 @@
     ```cmd
     dir /s /b C:\*.txt
     ```
+    <img width="580" height="406" alt="image" src="https://github.com/user-attachments/assets/9f82aee1-3dfb-46ee-8924-29152d8a713d" />
+
 * **The Discovery:** The search identified a high-value file at `C:\Users\Administrator\Desktop\FLAG1.txt`.
 * **The Flag:** I used the `type` command to retrieve the proof of compromise: 
     **`PwnTillDawnAcademyIsAwesome!!!`**
 * **Additional Loot:** I also uncovered `C:\tmp\pw.txt`, which contained cleartext credentials for the **Administrator** and **Jboden**, highlighting significant security misconfigurations.
 
-## Phase 5: Conclusion & Reporting
-* **Verification:** The flag was submitted to the PwnTillDawn portal for validation.
-* **Documentation:** All stages, including the exploit execution and file retrieval, were screenshotted for final submission to **Lecturer Adani Kamal**.
